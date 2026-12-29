@@ -1,0 +1,19 @@
+Package: NH.MITIICS
+Type: Package
+Title: Inference and Prediction for the Nadarajah-Haghighi Distribution under Multiple Interval Type-II Censoring
+Version: 1.0.0
+Authors@R: c(
+    person("Riyadh", "Al-Mosawi", email = "riyadh.al-mosawi@utq.edu.iq", role = c("aut", "cre")),
+    person("Sanku", "Dey", role = "aut"))
+Description: Functions for the Nadarajah-Haghighi (NH) distribution under multiple interval
+    type-II censoring (MIC-T2): generation of MIC-T2 samples, maximum likelihood estimation with
+    asymptotic, profile-likelihood (ULR) and parametric bootstrap (percentile, bootstrap-t, basic,
+    BC and BCa) intervals, maximum product of spacings estimation, and Bayesian estimation by
+    Markov chain Monte Carlo (Metropolis-within-Gibbs and an adaptive joint random-walk sampler)
+    with SEL and LINEX estimates and HPD credible intervals. The computations are written in C++.
+License: GPL (>= 3)
+Encoding: UTF-8
+Imports: Rcpp (>= 1.0.0)
+LinkingTo: Rcpp, RcppArmadillo, roptim, RcppProgress
+URL: https://github.com/RiyadhAl-Mosawi/NH.MITIICS
+BugReports: https://github.com/RiyadhAl-Mosawi/NH.MITIICS/issues

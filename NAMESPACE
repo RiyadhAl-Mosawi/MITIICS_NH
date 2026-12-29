@@ -1,0 +1,5 @@
+useDynLib(NH.MITIICS, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(cdf_cpp, pdf_cpp, sur_cpp, qnt_cpp, moment, NH_mean, NH_variance,
+       simulate_MITIICS_new_cpp, generate_MITIICS_new_cpp, loglik_cpp, lik_cpp,
+       Estim, Estim_MPS, Boot_CI, HyperPara_cpp, HyperPara_MITIICS_cpp, MH_sample, MH_block)
